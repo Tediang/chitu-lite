@@ -1,0 +1,9 @@
+Included public libraries (Apache License 2.0):
+- OkHttp 4.12.0, Copyright Square, Inc. https://github.com/square/okhttp
+- Okio JVM 3.6.0, Copyright Square, Inc. https://github.com/square/okio
+- Kotlin standard library 1.8.21, Copyright JetBrains s.r.o. https://github.com/JetBrains/kotlin
+License: https://www.apache.org/licenses/LICENSE-2.0
+Original OkHttp NOTICE is preserved alongside this file.
+Coordinates and SHA-256 values: dependencies.json.
+Libraries were copied from this machine's pre-existing Gradle artifact cache.
+No code from the reference matching application's business classes is included in the delivered application.

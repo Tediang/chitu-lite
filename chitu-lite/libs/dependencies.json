@@ -1,0 +1,17 @@
+[
+  {
+    "file": "okhttp-4.12.0.jar",
+    "sha256": "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0",
+    "origin": "com.squareup.okhttp3:okhttp:4.12.0"
+  },
+  {
+    "file": "okio-jvm-3.6.0.jar",
+    "sha256": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412",
+    "origin": "com.squareup.okio:okio-jvm:3.6.0"
+  },
+  {
+    "file": "kotlin-stdlib-1.8.21.jar",
+    "sha256": "042a1cd1ac976cdcfe5eb63f1d8e0b0b892c9248e15a69c8cfba495d546ea52a",
+    "origin": "org.jetbrains.kotlin:kotlin-stdlib:1.8.21"
+  }
+]

@@ -1,0 +1,9 @@
+/build/
+/.gradle/
+/app/build/
+/local.properties
+/qa/
+/signing/
+/keystore.properties
+/.idea/
+*.iml

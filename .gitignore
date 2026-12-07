@@ -1,0 +1,23 @@
+# Workspace material stays local. The Android project is the tracked product.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/.github/
+!/chitu-lite/
+
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+.env
+.env.*
+__pycache__/
+*.pyc
+*.class
+*.log
+.DS_Store
+Thumbs.db
