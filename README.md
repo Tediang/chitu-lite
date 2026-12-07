@@ -4,6 +4,18 @@
 
 需要 Android 12 或以上版本，应用包名为 `com.chitu.lite`。车型限制、安装升级和钥匙分享见 [Android 工程说明](chitu-lite/README.md)。
 
+## 界面预览
+
+<table>
+  <tr>
+    <td align="center"><img src="chitu-lite/docs/images/control.png" alt="控车页面显示当前车辆、连接状态和解锁锁车按钮" width="240"><br>控车</td>
+    <td align="center"><img src="chitu-lite/docs/images/account-and-keys.png" alt="我的页面提供账号同步与车辆蓝牙钥匙管理" width="240"><br>账号与钥匙</td>
+    <td align="center"><img src="chitu-lite/docs/images/dark-mode.png" alt="深色模式下的控车页面" width="240"><br>深色模式</td>
+  </tr>
+</table>
+
+截图来自 Android 模拟器，使用示例账号和车辆数据。
+
 ## 本地构建
 
 在 Windows 准备 PowerShell 7、JDK 17 或 21，以及 Android SDK Platform 35 和 Build Tools 36.0.0。要把 APK 安装到设备，再安装 Android SDK Platform Tools。依赖 JAR 已随仓库提供。
